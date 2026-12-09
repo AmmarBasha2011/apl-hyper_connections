@@ -1,20 +1,20 @@
 {
-  "name": "hyper_connections",
-  "package": "hyper-connections",
-  "version": "1.0.0",
-  "title": "مكتبة hyper_connections — مكتبة hyper_connections للغة APL للغة APL",
-  "description": "مكتبة hyper_connections للغة APL. كلمات عربية للغة APL تلف حزمة hyper_connections.",
-  "entry": "hyper_connections_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hyper-connections"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hyper_connections"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hyper_connections"
+ "name": "hyper_connections",
+ "package": "hyper-connections",
+ "version": "1.0.0",
+ "title": "مكتبة hyper_connections للغة APL",
+ "description": "مكتبة hyper_connections للغة APL. كلمات عربية للغة APL تلف حزمة hyper_connections.",
+ "entry": "hyper_connections_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hyper-connections"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hyper_connections"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hyper_connections"
 }
